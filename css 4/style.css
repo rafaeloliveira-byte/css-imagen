@@ -1,0 +1,14 @@
+..mural {
+  width: 900px;
+  background-color: #ddd;
+  margin: 0 auto; /* Centraliza o mural na tela */
+}
+
+.foto {
+  display: inline-block;
+  width: 200x;        /* Largura inicial */
+  padding: 20px;       /* Preenchimento interno */
+  border: 3px solid;   /* Moldura externa */
+  background: white;
+  height: 100;
+}
